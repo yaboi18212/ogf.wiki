@@ -35,6 +35,7 @@ this updates the window and returns if the window is running.
 lets say we need a window that has a blue square in it, and the background is purple.
 
 here is the code to do that.
+
 ```#include "OGF.h"
 
 using namespace ogf;
@@ -53,7 +54,8 @@ int main(int argc, char* argv[]) {
 		w.Fill_Rect(400 - 32, 223 - 32, 64, 64, BLUE);
 	}
 	return 0;
-}```
+}
+```
 
 as you can see i added a ``w.color`` argument, and set it as PURPLE. 
 ogf has lots of colors to chose from.
@@ -61,6 +63,7 @@ ogf has lots of colors to chose from.
 then i used the ``w.Fill_Rect()`` function. it takes x, y, width, height, and color.
 
 this is what it drew:
+
 ![Screenshot 2023-10-11 155539](https://github.com/yaboi18212/ogf/assets/66243153/f733938a-4349-47e9-a9ab-20d9c73c4744)
 
 you can use other functions like this one to draw other shapes, including polygons, circles, sprites, and by using Draw instead of Fill, you draw an outline.
