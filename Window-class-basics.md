@@ -54,8 +54,8 @@ int main(int argc, char* argv[]) {
 		w.Fill_Rect(400 - 32, 223 - 32, 64, 64, BLUE);
 	}
 	return 0;
-}
-```
+}```
+
 
 as you can see i added a ``w.color`` argument, and set it as PURPLE. 
 ogf has lots of colors to chose from.
