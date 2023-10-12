@@ -1,5 +1,8 @@
+
+# what is it?
 the ogf::Window class is obviously the most important one, because it houses windows, events, and all values associated with them.
 
+# how do to make a window
 lets say we want to define a window, with the name "Window class test" of width 800, height 446, and it is not resizable.
 
 this is the code for it:
@@ -32,6 +35,7 @@ we define the w object of ``Window`` class.
 we add our game loop with the argument ``w.Update()``.
 this updates the window and returns if the window is running.
 
+# drawing example
 lets say we need a window that has a blue square in it, and the background is purple.
 
 here is the code to do that.
@@ -67,6 +71,7 @@ this is what it drew:
 
 ![Screenshot 2023-10-11 155539](https://github.com/yaboi18212/ogf/assets/66243153/f733938a-4349-47e9-a9ab-20d9c73c4744)
 
+# other features
 you can use other functions like this one to draw other shapes, including polygons, circles, sprites, and by using Draw instead of Fill, you draw an outline.
 
 Window comes with an fps variable, delta time, max fps, set icon, and key events that you can use in your games. 
