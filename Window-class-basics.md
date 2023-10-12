@@ -94,7 +94,8 @@ int main(int argc, char* argv[]) {
 		if (w.k_space_held) w.Fill_Rect(400 - 32, 223 - 32, 64, 64, BLUE);
 	}
 	return 0;
-}```
+}
+```
 
 as you can see i added a ``w.max_FPS`` and set it to 60. now fps will try not to go over 60, but it can sometimes go to 61, as its not perfect.
 now, because i used the ``k_space_held`` the rectangle will only draw while the key ``space`` is ``held``. you can use ``pressed`` or ``released`` too.
