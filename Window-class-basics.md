@@ -2,7 +2,7 @@
 # what is it?
 the Window class is obviously the most important one, because it houses windows, events, and all values associated with them.
 
-# how do to make a window
+# how to make a window
 to make a window in OGF, you have to make a class that inherits from either ``Physics::Window``, aka a window that has physics and a world attached to it, 
 or ``No_Physics::Window``, a window that does not.
 to make said class, you have to do this.
